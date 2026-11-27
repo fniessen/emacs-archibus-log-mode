@@ -320,6 +320,9 @@
                     ("H" . ablog-previous-highlighted-class)
                     ("h" . ablog-next-highlighted-class)
                     ("C-a" . ablog-move-beginning-of-line)
+                    ("C-c w" . ablog-kill-ring-save-sql-command)
+                    ("H-w" . ablog-kill-ring-save-sql-command)
+                    ("M-²" . ablog-kill-ring-save-sql-command)
                     ("C-x C-j" . nil)))) ; Disable dired-jump.
 
     ;; Set parent map for ablog-map.
@@ -822,10 +825,6 @@ edit a log file which is still in use.  So, hide is preferred..."
                       (point))))
       (copy-region-as-kill beg end)
       (message "Copied the current SQL command"))))
-
-(define-key global-map (kbd "C-c w") #'ablog-kill-ring-save-sql-command)
-(define-key global-map (kbd "H-w")   #'ablog-kill-ring-save-sql-command)
-(define-key global-map (kbd "M-²")   #'ablog-kill-ring-save-sql-command)
 
 (provide 'ablog)
 
