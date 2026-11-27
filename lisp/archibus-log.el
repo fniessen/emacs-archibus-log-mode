@@ -1,6 +1,6 @@
-;;; archibus-log.el -- major mode for viewing ARCHIBUS Log files
+;;; archibus-log.el -- major mode for viewing ARCHIBUS Log files  -*- lexical-binding: t -*-
 
-;; Copyright (C) 2016-2024 Fabrice Niessen. All rights reserved.
+;; Copyright (C) 2016-2026 Fabrice Niessen. All rights reserved.
 
 ;; This program is free software; you can redistribute it and/or
 ;; modify it under the terms of the GNU General Public License as
@@ -78,12 +78,27 @@
     "LicenseValuesLoader"
     "LocalizedStringsLoader"
     "LoggingPropertyPlaceholderConfigurer"
+    "MithrilAuthConfigJdbcLoader"
+    "MithrilAuthConfigStore"
+    "MithrilBrandingConfigJdbcLoader"
+    "MithrilBrandingConfigStore"
+    "MithrilDiagnostics"
+    "MithrilFilter"
+    "MithrilFirewallAuditLogger"
+    "MithrilFirewallConfigJdbcLoader"
+    "MithrilFirewallConfigStore"
+    "MithrilGeneralConfigJdbcLoader"
+    "MithrilGeneralConfigStore"
+    "MithrilSessionStore"
+    "MithrilTokenServiceImpl"
+    "MithrilTokenValidator"
     "NavigationPagesPublisher"
     "NotAuthenticated"
     "PanelDefLoader"
     "PooledDbDriverImpl"
     "ProjectImpl"
     "PropertiesLoaderSupport"
+    "QuartzSchedulerThread"
     "QueryDefImplBase"
     "RecordPersistenceImpl"
     "RecordsPersistenceImpl"
@@ -97,6 +112,10 @@
     "ReportDefValidator"
     "RestrictionForFieldsImpl"
     "RestrictionParsedImpl"
+    "SecretAuditInstaller"
+    "SecretServiceConfig"
+    "SecretServiceImpl"
+    "SecretServiceInstaller"
     "SecurityControllerImpl"
     "SecurityControllerTemplate"
     "SecurityNamespaceHandler"
