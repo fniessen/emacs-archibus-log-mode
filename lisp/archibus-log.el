@@ -551,11 +551,10 @@
   ;;     (5 'ablog-class-name-face)
   ;;     (6 'ablog-highlight-face))))
 
-  ;; Highlight dates which are clearly in the future (>=2025, maybe wrong timestamps?)
-  (highlight-regexp "['\"]202[5-9]-[[:digit:]][[:digit:]]-[[:digit:]][[:digit:]]['\"]" 'ablog-error-face)
-  (highlight-regexp "['\"]20[3-9][[:digit:]]-[[:digit:]][[:digit:]]-[[:digit:]][[:digit:]]['\"]" 'ablog-error-face)
-  (highlight-regexp "['\"]2[1-9][[:digit:]][[:digit:]]-[[:digit:]][[:digit:]]-[[:digit:]][[:digit:]]['\"]" 'ablog-error-face)
-  (highlight-regexp "['\"][3-9][[:digit:]][[:digit:]][[:digit:]]-[[:digit:]][[:digit:]]-[[:digit:]][[:digit:]]['\"]" 'ablog-error-face)
+  ;; Highlight dates which are clearly in the future (maybe wrong timestamps?).
+  (font-lock-add-keywords
+   nil
+   '((ablog--future-date-matcher (2 'ablog-error-face))))
 
   ;; Highlight times which are out of normal working hours (maybe wrong timestamps?)
   (highlight-regexp " 0[01234567][[:digit:]]:[[:digit:]][[:digit:]]:[[:digit:]][[:digit:]]['\"]" 'ablog-error-face)
@@ -576,6 +575,17 @@
                                         ; rather than '@'.
   (highlight-regexp "at .*invoke0.*" 'ablog-stack-trace-separator-face)
   (highlight-regexp ", database=\\[\\(security\\|schema\\|data\\)\\]" 'ablog-ignore-face))
+
+(defun ablog--future-date-matcher (limit)
+  "Search forward for quoted ISO dates after today, stopping at LIMIT."
+  (let ((today (format-time-string "%Y-%m-%d")))
+    (catch 'found
+      (while (re-search-forward
+              "\\(['\"]\\)\\([[:digit:]]\\{4\\}-[[:digit:]]\\{2\\}-[[:digit:]]\\{2\\}\\)\\1"
+              limit t)
+        (when (string> (match-string-no-properties 2) today)
+          (throw 'found t)))
+      nil)))
 
 (defvar ablog-hook nil
   "Hooks run when changing to ARCHIBUS-Log mode.")
