@@ -797,8 +797,7 @@ edit a log file which is still in use.  So, hide is preferred..."
 (defun ablog-display-count-errors ()
   "Display the number of [ERROR]."
   (interactive)
-  (message "%d [ERROR] found" (ablog-count-errors))
-  (sleep-for 0 500))
+  (message "%d [ERROR] found" (ablog-count-errors)))
 
 (defun ablog-delete-leading-output-columns ()
   "Delete \"[PRIOR][Date Time][Class] - \" prefix in each line of the buffer. XXX"
