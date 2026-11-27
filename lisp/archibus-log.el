@@ -128,7 +128,7 @@
     "ViewSimpleTag"
     "WorkflowRulesContainerLoader"
     "XmlBeanDefinitionReader")
-  "*All class names that are in this list will be ignored.")
+  "*Class names in this list are ignored by the log highlighter.")
 
 (defvar ablog-highlighted-class-names
   '("AbstractApplicationContext"
@@ -155,156 +155,156 @@
     "ProjectLoader"
     "StepManagerImpl"
     "WorkflowRulesContainerImpl")
-  "*All class names that are in this list will be highlighted.")
+  "*Class names in this list receive special highlighting.")
 
 (defface ablog-bold-face
   '((t :weight bold))
-  "Font face for logging priority level.")
+  "Face for emphasizing status fields in log messages.")
 
 (defface ablog-priority-face
   '((t :foreground "#17AC69"))
-  "Font face for logging priority level.")
+  "Face for log priority labels.")
 
 (defface ablog-time-face
   '((t :foreground "#008ED1"))
-  "font face for sql")
+  "Face for timestamps in log entries.")
 
 (defface ablog-time-highlighted-face
   '((t :foreground "magenta"))
-  "font face for sql")
+  "Face for timestamps in specially highlighted log entries.")
 
 (defface ablog-time-updated-face
   '((t :foreground "#FF8001"))
-  "font face for sql")
+  "Face for timestamps on record-update messages.")
 
 (defface ablog-time-warning-face
   '((t :weight bold :foreground "#FB9500" :background "#FFFBD5"))
-  "font face for timestamp of warning lines")
+  "Face for timestamps on warning log entries.")
 
 (defface ablog-time-error-face
   '((t :foreground "#C12E2A"))
-  "font face for error lines")
+  "Face for timestamps on error log entries.")
 
 (defface ablog-number-of-records-face
   '((t :weight bold :foreground "blue"))
-  "font face for sql")
+  "Face for counts of records affected by SQL statements.")
 
 (defface ablog-time-1-record-updated-face
   '((t :weight bold :foreground "#3B8416"))
-  "font face for sql")
+  "Face for timestamps on updates that affect one record.")
 
 (defface ablog-msg-1-record-updated-face
   '((t :weight bold :foreground "#3B8416" :background "#EFFFEF"))
- "font face for sql")
+  "Face for update messages that affect one record.")
 
 (defface ablog-time-mult-records-updated-face
   '((t :weight bold :foreground "#FF8001"))
-  "font face for sql")
+  "Face for timestamps on updates that affect multiple records.")
 
 (defface ablog-msg-mult-records-updated-face
   '((t :weight bold :foreground "#FF8001" :background "#EFFFEF"))
-  "font face for sql")
+  "Face for update messages that affect multiple records.")
 
 (defface ablog-time-no-records-updated-face
   '((t :weight bold :foreground "red"))
-  "font face for sql")
+  "Face for timestamps on updates that affect no records.")
 
 (defface ablog-msg-no-records-updated-face
   '((t :weight bold :foreground "red" :background "#FFEFEF"))
-  "font face for sql")
+  "Face for update messages that affect no records.")
 
 (defface ablog-class-name-face
   '((t :foreground "green4"))
-  "font face for sql")
+  "Face for class names in log entries.")
 
 (defface ablog-ignore-face
   '((t :foreground "#C9C9C9"))          ; #D4D4D4.
-  "font face for sql")
+  "Face for log text that should be de-emphasized.")
 
 (defface ablog-sql-insert-face
   '((t :foreground "#3B8416" :background "#E5F0CB"))
-  "Face for highlighting SQL INSERT statements in log file.")
+  "Face for SQL INSERT statements.")
 
 (defface ablog-sql-select-face
   '((t :foreground "#FF8001" :background "#FFFFCC"))
-  "Face for highlighting SQL SELECT statements in log file.")
+  "Face for SQL SELECT statements.")
 
 (defface ablog-sql-update-face
   '((t :foreground "#3A87AD" :background "#D9EDF7"))
-  "Face for highlighting SQL UPDATE statements in log file.")
+  "Face for SQL UPDATE statements.")
 
 (defface ablog-sql-delete-face
   '((t :foreground "#B94A48" :background "#F2DEDE"))
-  "Face for highlighting SQL DELETE statements in log file.")
+  "Face for SQL DELETE statements.")
 
 (defface ablog-sql-alter-face
   '((t :weight bold :foreground "white" :background "#0173C7"))
-  "Face for highlighting SQL ALTER statements in log file.")
+  "Face for SQL schema-change statements.")
 
 (defface ablog-highlight-face
   '((t :foreground "magenta"))
-  "font face for highlighting special lines")
+  "Face for log entries from specially highlighted classes.")
 
 (defface ablog-highlight-id-face
   '((t :foreground "#0074E8"))
-  "Font face for logging priority level.")
+  "Face for identifiers ending in `_id'.")
 
 (defface ablog-highlight-string-face
   '((t :weight bold :foreground "#DD00A9"))
-  "font face for highlighting strings")
+  "Face for quoted strings in log messages.")
 
 (defface ablog-highlight-number-face
   '((t :weight bold :foreground "#058B00"))
-  "font face for highlighting numbers")
+  "Face for numeric values in log messages.")
 
 (defface ablog-highlight-null-face
   '((t :foreground "#737373"))
-  "font face for highlighting NULL keyword")
+  "Face for `NULL' values in SQL statements.")
 
 (defface ablog-warning-face
   '((t :weight bold :foreground "#715100" :background "#FFFBD5"))
-  "font face for warning lines")
+  "Face for warning log entries.")
 
 (defface ablog-error-face
   '((t :weight bold :foreground "#FF3125" :background "#FFFF88"))
-  "font face for error lines")
+  "Face for error log entries.")
 
 (defface ablog-stack-trace-archibus-face
   '((t :weight bold :foreground "#C12E2A"))
-  "font face for error lines")
+  "Face for Archibus frames in Java stack traces.")
 
 (defface ablog-stack-trace-face
   '((t :foreground "#C12E2A"))
-  "font face for error lines")
+  "Face for frames in Java stack traces.")
 
 (defface ablog-separator-face
   '((t :overline "red" :background "#FFF3F3"))
-  "font face for separator lines")
+  "Face for separators between log sections.")
 
 (defface ablog-sub-separator-face
   '((t :overline "red"))
-  "font face for sub-separator lines") ;; sub-requests (within a click-operation).
+  "Face for separators between subrequests in a click operation.")
 
 (defface ablog-stack-trace-separator-face
   '((t :overline "red" :foreground "#C9C9C9"))
-  "font face for separator lines in stack traces")
+  "Face for separator lines within Java stack traces.")
 
 ;; Constants.
 (defconst ablog-error-regexp
   "\\(\\[ERROR\\]\\|ruleFailed\\|Rule.* failed\\)"
-  "Regexp to recognize errors in the ARCHIBUS log file.")
+  "Regexp matching error markers in Archibus log entries.")
 
 (defconst ablog-sql-read-or-change-regexp
   "\\(DbConnectionImpl\\|ArSqlUtils\\)"
-  "Regexp to recognize SQL statements in the ARCHIBUS log file.")
+  "Regexp matching log entries from SQL-related classes.")
 
 (defconst ablog-sql-read-regexp
   "\\(DbConnectionImpl\\|ArSqlUtils\\)\\] - \\[ *\\([Ss][Ee][Ll][Ee][Cc][Tt]\\) "
-  "Regexp to recognize SQL read statements in the ARCHIBUS log file.")
+  "Regexp matching SELECT statements in Archibus logs.")
 
 (defconst ablog-sql-change-regexp
   "\\(DbConnectionImpl\\|ArSqlUtils\\).*\\([Ii][Nn][Ss][Ee][Rr][Tt] [Ii][Nn][Tt][Oo]\\|[Uu][Pp][Dd][Aa][Tt][Ee]\\|[Dd][Ee][Ll][Ee][Tt][Ee] [Ff][Rr][Oo][Mm]\\|[Aa][Ll][Tt][Ee][Rr]\\|MERGE\\|merge\\|Merge\\|TRUNCATE TABLE\\|TRUNCATE table\\|BEGIN EXECUTE IMMEDIATE\\|CREATE INDEX\\|CREATE OR REPLACE VIEW\\|CREATE VIEW\\|ALTER VIEW\\|DROP VIEW\\) "
-  "Regexp to recognize SQL modification statements in the ARCHIBUS log file.")
+  "Regexp matching SQL write and schema-change statements in Archibus logs.")
 
 ;;; Key map.
 (defvar ablog-map
@@ -333,10 +333,10 @@
       (define-key map (kbd (car binding)) (cdr binding)))
 
     map)
-  "Keymap for ablog buffers.")
+  "Keymap for `ablog-mode' buffers.")
 
 (defun ablog-highlight-fields ()
-  "Highlight ARCHIBUS log file."
+  "Add font-lock rules for Archibus log syntax in the current buffer."
   (interactive)
 
   (setq font-lock-multiline t)
@@ -580,7 +580,8 @@
   (highlight-regexp ", database=\\[\\(security\\|schema\\|data\\)\\]" 'ablog-ignore-face))
 
 (defun ablog--future-date-matcher (limit)
-  "Search forward for quoted ISO dates after today, stopping at LIMIT."
+  "Find a quoted ISO date later than today before LIMIT.
+Leave match data for the date in group 2."
   (let ((today (format-time-string "%Y-%m-%d")))
     (catch 'found
       (while (re-search-forward
@@ -591,11 +592,12 @@
       nil)))
 
 (defvar ablog-hook nil
-  "Hooks run when changing to ARCHIBUS-Log mode.")
+  "Hook run after a buffer enters `ablog-mode'.")
 
 (define-derived-mode ablog-mode text-mode "ABLog"
-  "Major mode for viewing ARCHIBUS Log files.
+  "Major mode for viewing Archibus log files.
 
+The buffer is read-only.  Key bindings:
 \\{ablog-map}"
   :group 'ablog
 
@@ -633,10 +635,11 @@
 (add-to-list 'auto-mode-alist '("archibus\\.log\\'" . ablog-mode))
 
 (defconst ablog-idle-interval 3
-  "Number of seconds to wait before inserting separator.")
+  "Minimum timestamp gap, in seconds, for displaying a separator.")
 
 (defun ablog-display-separator-line ()
-  "Separate blocks of log lines with a horizontal line."
+  "Display separators above log lines after timestamp gaps.
+A separator is displayed when the gap exceeds `ablog-idle-interval'."
   (interactive)
   (message "Adding separator lines... (This can take a while)")
   (save-excursion
@@ -653,7 +656,8 @@
   (message "Adding separator lines... Done"))
 
 (defun ablog-error-navigation (direction)
-  "Navigate to the previous or next error based on DIRECTION (1 for next, -1 for previous)."
+  "Search for an error in DIRECTION and display its position in the error count.
+DIRECTION must be 1 to search forward or -1 to search backward."
   (let ((case-fold-search nil))
     (if (re-search-forward ablog-error-regexp nil t direction)
         (progn
@@ -664,18 +668,18 @@
       (message (if (= direction 1) "No more errors" "No previous errors")))))
 
 (defun ablog-previous-error ()
-  "Go to the previous error."
+  "Move to the previous error and display its position in the error count."
   (interactive)
   (beginning-of-line)
   (ablog-error-navigation -1))
 
 (defun ablog-next-error ()
-  "Go to the next error."
+  "Move to the next error and display its position in the error count."
   (interactive)
   (ablog-error-navigation 1))
 
 (defun ablog-previous-read-or-change ()
-  "Go to line of previous SQL statement."
+  "Move to the previous SQL read or change entry."
   (interactive)
   (move-beginning-of-line nil)
   (let ((case-fold-search nil))
@@ -685,12 +689,12 @@
   )
 
 (defun ablog-next-read-or-change ()
-  "Go to line of next SQL statement."
+  "Move to the next SQL read or change entry."
   (interactive)
   (search-forward-regexp ablog-sql-read-or-change-regexp))
 
 (defun ablog-previous-read ()
-  "Go to line of previous SELECT SQL statement."
+  "Move to the previous SQL SELECT entry."
   (interactive)
   (move-beginning-of-line nil)
   (search-backward-regexp ablog-sql-read-regexp)
@@ -699,12 +703,12 @@
   )
 
 (defun ablog-next-read ()
-  "Go to line of next SELECT SQL statement."
+  "Move to the next SQL SELECT entry."
   (interactive)
   (search-forward-regexp ablog-sql-read-regexp))
 
 (defun ablog-previous-change ()
-  "Go to line of previous INSERT, UPDATE, DELETE or ALTER SQL or ... statement."
+  "Move to the previous SQL write or schema-change entry."
   (interactive)
   (move-beginning-of-line nil)
   (search-backward-regexp ablog-sql-change-regexp)
@@ -713,18 +717,18 @@
   )
 
 (defun ablog-next-change ()
-  "Go to line of next INSERT, UPDATE, DELETE or ALTER SQL or ... statement."
+  "Move to the next SQL write or schema-change entry."
   (interactive)
   (search-forward-regexp ablog-sql-change-regexp))
 
 (defun ablog-previous-highlighted-class ()
-  "Go to line of previous highlighted class."
+  "Move to the previous entry from a specially highlighted class."
   (interactive)
   (move-beginning-of-line nil)
   (search-backward-regexp (concat "\\[" (regexp-opt ablog-highlighted-class-names 'paren) "\\]")))
 
 (defun ablog-next-highlighted-class ()
-  "Go to line of next highlighted class."
+  "Move to the next entry from a specially highlighted class."
   (interactive)
   (move-beginning-of-line nil)
   (forward-line 1)
@@ -733,7 +737,7 @@
 ;;; Extra: ---------------------------------------------------------------------
 
 (defun ablog-move-beginning-of-line ()
-  "Move point to the beginning..."
+  "Move point to the message text on the current log line."
   (interactive)
   (move-beginning-of-line nil)
   (search-forward "] - ["))
@@ -741,9 +745,8 @@
 ;; XXX See https://www.reddit.com/r/emacs/comments/4rif8d/emacs_lisp_listnonmatchinglines/?
 
 (defun ablog-hide-lines-not-matching-sql (beg end)
-  "When called with no active region, quiet the whole buffer instead.
-Hide messages from ignored classes from POINT?  Wished from point XXX.
-flush-lines. Should work on a region."
+  "Hide non-DbConnectionImpl lines and routine database messages.
+BEG and END are ignored; filtering applies to the whole buffer."
   (interactive "r")
   ;; (if (use-region-p) ...
   ;; (hide-lines-matching (regexp-opt ablog-ignored-class-names 'paren))
@@ -756,7 +759,7 @@ flush-lines. Should work on a region."
   (hide-lines-matching " - \\[\\*\\*\\*COMMIT\\*\\*\\*"))
 
 (defun org-copy-visible (beg end)
-  "Copy the visible parts of the region."
+  "Copy visible text between BEG and END to the kill ring."
   (interactive "r")
   (let ((result ""))
     (while (/= beg end)
@@ -768,46 +771,48 @@ flush-lines. Should work on a region."
     (kill-new result)))
 
 (defun ablog-hide-lines-not-matching-sql-writes (beg end)
-  "When called with no active region, strongly quiet the whole buffer instead.
-Hide SELECT.  Use `flush-lines' or `hide-lines-matching' XXX???  We could not
-edit a log file which is still in use.  So, hide is preferred..."
+  "Hide non-DbConnectionImpl and SELECT lines from the whole buffer.
+BEG and END are ignored; database setup and commit messages are hidden too."
   (interactive "r")
   (ablog-hide-lines-not-matching-sql beg end)
   (hide-lines-matching "DbConnectionImpl\\] - \\[ ?SELECT"))
 
 (defun ablog-show-all-lines ()
-  "Show all lines hidden."
+  "Show all lines hidden by the line-hiding commands."
   (interactive)
   (hide-lines-show-all))
 
 (defun ablog-show-error ()
-  "XXX Error with keep-lines as archibus.log is read-only XXX"
+  "Keep error and stack-trace lines, deleting all other lines.
+XXX The current buffer must be writable. XXX"
   (interactive)
   (save-excursion
     (goto-char (point-min))
     (keep-lines "^\\(\\[ERROR\\]\\|	at \\|	...\\|Caused by: \\)")))
 
 (defun ablog-count-errors ()
-  "Return the number of [ERROR]."
+  "Return the number of `[ERROR]' markers in the current buffer."
   (interactive)
   (save-excursion
     (goto-char (point-min))
     (count-matches "\\[ERROR\\]")))
 
 (defun ablog-display-count-errors ()
-  "Display the number of [ERROR]."
+  "Display the number of `[ERROR]' markers in the echo area."
   (interactive)
   (message "%d [ERROR] found" (ablog-count-errors)))
 
 (defun ablog-delete-leading-output-columns ()
-  "Delete \"[PRIOR][Date Time][Class] - \" prefix in each line of the buffer. XXX"
+  "Remove the recognized log prefix from each matching line.
+XXX The timestamp pattern is fixed to 2017-05-31 11:52:01,093. XXX"
   (interactive)
   (save-excursion
     (while (re-search-forward "^\\(\\[[A-Z ]*\\]\\[2017-05-31 11:52:01,093\\]\\[[[:alnum:]]*\\] - \\)" nil t)
       (replace-match ""))))
 
 (defun ablog-kill-ring-save-sql-command ()
-  "Save the current code block as if killed, but don't kill it."
+  "Copy the current SQL command to the kill ring without removing it.
+The command is expected to end with `, database=[data]]'."
   (interactive)
   (save-excursion
     (let ((beg (progn (beginning-of-line)
